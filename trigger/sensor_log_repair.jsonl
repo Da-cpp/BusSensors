@@ -1,0 +1,13 @@
+{"time": "17:22:43.694", "id": "Repair_Button", "rssi": -42, "hex": "01326462", "status": "TRIGGER DETECTED!", "vibration": 0}
+{"time": "17:23:06.734", "id": "Repair_Button", "rssi": -28, "hex": "01366463", "status": "TRIGGER DETECTED!", "vibration": 0}
+{"time": "17:23:07.926", "id": "Repair_Button", "rssi": -24, "hex": "01376462", "status": "TRIGGER DETECTED!", "vibration": 0}
+{"time": "17:26:49.032", "id": "Repair_Button", "rssi": -38, "hex": "01486402", "status": "TRIGGER DETECTED!", "vibration": 0}
+{"time": "17:29:24.451", "id": "Repair_Button", "rssi": -34, "hex": "01566463", "status": "Idle", "vibration": 0}
+{"time": "17:29:41.683", "id": "Repair_Button", "rssi": -16, "hex": "01596463", "status": "Idle", "vibration": 0}
+{"time": "17:29:46.764", "id": "Repair_Button", "rssi": -16, "hex": "015a6462", "status": "Idle", "vibration": 0}
+{"time": "17:30:56.635", "id": "Repair_Button", "rssi": -26, "hex": "015f6403", "status": "\ud83d\udea8 REPAIR BUTTON PRESSED!", "vibration": 0}
+{"time": "17:31:05.960", "id": "Repair_Button", "rssi": -34, "hex": "01636463", "status": "Unknown State (63)", "vibration": 0}
+{"time": "17:31:15.522", "id": "Repair_Button", "rssi": -34, "hex": "01646463", "status": "Unknown State (63)", "vibration": 0}
+{"time": "17:31:30.520", "id": "Repair_Button", "rssi": -42, "hex": "01666462", "status": "Unknown State (62)", "vibration": 0}
+{"time": "17:31:31.835", "id": "Repair_Button", "rssi": -32, "hex": "01676463", "status": "Unknown State (63)", "vibration": 0}
+{"time": "18:22:27.004", "id": "Repair_Button", "rssi": -127, "hex": "01676463", "status": "Unknown State (63)", "vibration": 0}

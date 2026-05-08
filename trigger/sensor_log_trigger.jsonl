@@ -1,0 +1,24 @@
+{"time": "17:03:57.405", "id": "MSE01_Trigger", "rssi": -50, "hex": "a1206400b7f54a0000c3", "status": "Idle"}
+{"time": "17:03:59.405", "id": "MSE01_Trigger", "rssi": -38, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "17:04:12.393", "id": "MSE01_Trigger", "rssi": -32, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "17:04:14.393", "id": "MSE01_Trigger", "rssi": -32, "hex": "a1206400b7f54a0000c3", "status": "Idle"}
+{"time": "17:20:12.737", "id": "Repair_Button", "rssi": -34, "hex": "01216443", "status": "TRIGGER DETECTED!"}
+{"time": "17:20:27.739", "id": "Repair_Button", "rssi": -30, "hex": "01226403", "status": "TRIGGER DETECTED!"}
+{"time": "17:20:42.735", "id": "Repair_Button", "rssi": -30, "hex": "01236401", "status": "TRIGGER DETECTED!"}
+{"time": "17:20:57.734", "id": "Repair_Button", "rssi": -30, "hex": "01246401", "status": "TRIGGER DETECTED!"}
+{"time": "07:29:39.814", "id": "MSE01_Trigger", "rssi": -54, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:29:41.825", "id": "MSE01_Trigger", "rssi": -58, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:29:54.820", "id": "MSE01_Trigger", "rssi": -54, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:29:56.814", "id": "MSE01_Trigger", "rssi": -52, "hex": "a1206400b7f54a0000c3", "status": "Idle"}
+{"time": "07:51:33.121", "id": "MSE01_Trigger", "rssi": -50, "hex": "a1206400b7f54a0000c3", "status": "Idle"}
+{"time": "07:51:35.135", "id": "MSE01_Trigger", "rssi": -48, "hex": "a1206400b7f54a0000c3", "status": "Idle"}
+{"time": "07:51:48.143", "id": "MSE01_Trigger", "rssi": -40, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:51:52.125", "id": "MSE01_Trigger", "rssi": -40, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:58:50.713", "id": "MSE01_Trigger", "rssi": -36, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:58:59.925", "id": "MSE01_Trigger", "rssi": -42, "hex": "0215e2c56db5dffb48d2b060d0f5a71096e000000000c5", "status": "Idle"}
+{"time": "07:58:59.939", "id": "MSE01_Trigger", "rssi": -42, "hex": "0215e2c56db5dffb48d2b060d0f5a71096e000000000c5", "status": "Idle"}
+{"time": "07:59:12.696", "id": "MSE01_Trigger", "rssi": -36, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:59:24.974", "id": "MSE01_Trigger", "rssi": -42, "hex": "0215e2c56db5dffb48d2b060d0f5a71096e000000000c5", "status": "Idle"}
+{"time": "07:59:24.977", "id": "MSE01_Trigger", "rssi": -42, "hex": "0215e2c56db5dffb48d2b060d0f5a71096e000000000c5", "status": "Idle"}
+{"time": "07:59:25.688", "id": "MSE01_Trigger", "rssi": -42, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}
+{"time": "07:59:27.688", "id": "MSE01_Trigger", "rssi": -38, "hex": "a1206401b7f54a0000c3", "status": "TRIGGER DETECTED!"}

@@ -1,98 +1,164 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import React from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  SafeAreaView,
+  ScrollView,
+  Pressable,
+  Dimensions,
+} from 'react-native';
 
-import { HelloWave } from '@/components/hello-wave';
-import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { Link } from 'expo-router';
+const { width } = Dimensions.get('window');
 
-export default function HomeScreen() {
+const COLORS = {
+  background: '#031339',
+  surface: '#1e293b',
+  primary: '#f9d212',
+  text: '#f8fafc',
+  textMuted: '#94a3b8',
+  success: '#10b981',
+  border: '#334155',
+};
+
+export default function LandingPage({ navigation }: any) {
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
-      headerImage={
-        <Image
-          source={require('@/assets/images/partial-react-logo.png')}
-          style={styles.reactLogo}
-        />
-      }>
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
-        <HelloWave />
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
-        <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
-          Press{' '}
-          <ThemedText type="defaultSemiBold">
-            {Platform.select({
-              ios: 'cmd + d',
-              android: 'cmd + m',
-              web: 'F12',
-            })}
-          </ThemedText>{' '}
-          to open developer tools.
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <Link href="/modal">
-          <Link.Trigger>
-            <ThemedText type="subtitle">Step 2: Explore</ThemedText>
-          </Link.Trigger>
-          <Link.Preview />
-          <Link.Menu>
-            <Link.MenuAction title="Action" icon="cube" onPress={() => alert('Action pressed')} />
-            <Link.MenuAction
-              title="Share"
-              icon="square.and.arrow.up"
-              onPress={() => alert('Share pressed')}
-            />
-            <Link.Menu title="More" icon="ellipsis">
-              <Link.MenuAction
-                title="Delete"
-                icon="trash"
-                destructive
-                onPress={() => alert('Delete pressed')}
-              />
-            </Link.Menu>
-          </Link.Menu>
-        </Link>
+    <SafeAreaView style={styles.container}>
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scrollPadding}>
+        
+        {/*top Header */}
+        <View style={styles.header}>
+          <View>
+            <Text style={styles.greeting}>Good Morning,</Text>
+            <Text style={styles.userName}>Denee Charles</Text>
+          </View>
+          <View style={styles.avatar} />
+        </View>
 
-        <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
-      </ThemedView>
-    </ParallaxScrollView>
+        {/*fleet Stats Overview */}
+        <View style={styles.statsRow}>
+          <View style={styles.statCard}>
+            <Text style={styles.statNumber}>12</Text>
+            <Text style={styles.statLabel}>Active Buses</Text>
+          </View>
+          <View style={styles.statCard}>
+            <Text style={[styles.statNumber, { color: COLORS.success }]}>84%</Text>
+            <Text style={styles.statLabel}>Avg. Bus Load</Text>
+          </View>
+        </View>
+
+        {/*visual map placeholder */}
+        <Text style={styles.sectionTitle}>Bus Network Status</Text>
+        <View style={styles.mapPlaceholder}>
+          <View style={[styles.mapPin, { top: '30%', left: '40%' }]} />
+          <View style={[styles.mapPin, { top: '60%', left: '20%', opacity: 0.5 }]} />
+          <View style={[styles.mapPin, { top: '50%', left: '70%' }]} />
+          <Text style={styles.mapText}>Live Fleet GPS Tracking</Text>
+        </View>
+
+        
+        
+        
+
+        {/* call to action */}
+        <Pressable style={styles.mainButton}>
+          <Text style={styles.buttonText}>Launch Full Scanner</Text>
+        </Pressable>
+
+      </ScrollView>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  titleContainer: {
+  container: { flex: 1, backgroundColor: COLORS.background },
+  scrollPadding: { padding: 24, paddingBottom: 60 },
+  
+  header: { 
+    flexDirection: 'row', 
+    justifyContent: 'space-between', 
+    alignItems: 'center', 
+    marginBottom: 30 
+  },
+  greeting: { color: COLORS.textMuted, fontSize: 14 },
+  userName: { color: COLORS.text, fontSize: 22, fontWeight: 'bold' },
+  avatar: { width: 45, height: 45, borderRadius: 22, backgroundColor: COLORS.primary, borderWidth: 1, borderColor: COLORS.border },
+
+  statsRow: { flexDirection: 'row', gap: 15, marginBottom: 30 },
+  statCard: { 
+    flex: 1, 
+    backgroundColor: COLORS.surface, 
+    padding: 20, 
+    borderRadius: 20, 
+    borderWidth: 1, 
+    borderColor: COLORS.border 
+  },
+  statNumber: { color: COLORS.primary, fontSize: 24, fontWeight: '800' },
+  statLabel: { color: COLORS.textMuted, fontSize: 12, marginTop: 4 },
+
+  sectionTitle: { 
+    color: COLORS.text, 
+    fontSize: 18, 
+    fontWeight: '700', 
+    marginBottom: 15, 
+    letterSpacing: 0.5 
+  },
+
+  mapPlaceholder: {
+    width: '100%',
+    height: 180,
+    backgroundColor: '#0a101f',
+    borderRadius: 24,
+    marginBottom: 30,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    overflow: 'hidden',
+  },
+  mapPin: { position: 'absolute', width: 12, height: 12, borderRadius: 6, backgroundColor: COLORS.primary },
+  mapText: { color: COLORS.textMuted, fontSize: 12, fontWeight: '500' },
+
+  busListItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    backgroundColor: COLORS.surface,
+    padding: 16,
+    borderRadius: 18,
+    marginBottom: 12,
+    borderWidth: 1,
+    borderColor: COLORS.border,
   },
-  stepContainer: {
-    gap: 8,
-    marginBottom: 8,
+  busIconContainer: { 
+    width: 48, 
+    height: 48, 
+    backgroundColor: '#161e2b', 
+    borderRadius: 12, 
+    justifyContent: 'center', 
+    alignItems: 'center' 
   },
-  reactLogo: {
-    height: 178,
-    width: 290,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
+  busInfo: { flex: 1, marginLeft: 15 },
+  busName: { color: COLORS.text, fontSize: 16, fontWeight: '700' },
+  busRoute: { color: COLORS.textMuted, fontSize: 12, marginTop: 2 },
+  chevron: { 
+    width: 8, 
+    height: 8, 
+    borderRightWidth: 2, 
+    borderTopWidth: 2, 
+    borderColor: COLORS.textMuted, 
+    transform: [{ rotate: '45deg' }] 
   },
+
+  mainButton: {
+    backgroundColor: COLORS.primary,
+    paddingVertical: 18,
+    borderRadius: 16,
+    alignItems: 'center',
+    marginTop: 20,
+    shadowColor: COLORS.primary,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+  },
+  buttonText: { color: '#000', fontWeight: '800', fontSize: 16 },
 });
